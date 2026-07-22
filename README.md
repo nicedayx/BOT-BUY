@@ -24,7 +24,7 @@
     "role40": "11xxxxxxxxxxxx",
     "channellog": "92xxxxxxxxxxxxx",
 
-    "ownerID": "10xxxxxxxxxxxxxxxx"
+    "ownerID": "10xxxxxxxxxxxxxxx"
 }
 ```
 
